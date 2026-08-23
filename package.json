@@ -15,7 +15,7 @@
   "dependencies": {
     "@vueuse/core": "^14.3.0",
     "dkfds": "^11.2.0",
-    "vue": "^3.5.32"
+    "vue": "^3.5.34"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "^6.20.2",
